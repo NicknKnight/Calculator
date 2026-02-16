@@ -21,6 +21,7 @@ const num8 = parseFloat(num8Input.value);
 const num9 = parseFloat(num9Input.value);
 
 
+//Append values to the display = input
 function appendToDisplay(value) {
     const display = document.getElementById("display");
     
@@ -30,10 +31,6 @@ function appendToDisplay(value) {
         display.value += value; 
     }
 }
-
-num1Input.addEventListener("input", () => {
-    displayResult();
-});
 
 //Buttons for operations
 const addButton = document.getElementById("addButton");
